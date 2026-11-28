@@ -3,7 +3,9 @@
        width="256"
        height="256"
     />
-  A really small application for selecting and copying text from your screen
+</p>
+<p align="center">
+    A small application for selecting and copying text from your screen
 </p>
 
 # CopyIt
