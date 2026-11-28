@@ -8,8 +8,6 @@
     A small application for selecting and copying text from your screen
 </p>
 
-# CopyIt
-
 <img width="800" height="456" alt="CopyItDemonstration" src="https://github.com/user-attachments/assets/a6ad8478-7190-44aa-b290-a7253963fa1c" />
 
 copyIt uses Apple's Vision API for reading text from an image and
