@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/master.swiftdeps"
+  },
+  "/Users/Dev/projects/copyIt/CommandLineTool/Sources/main.swift": {
+    "dependencies": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/main.d",
+    "object": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/main.swift.o",
+    "swiftmodule": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/main.swiftdeps",
+    "diagnostics": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/main.dia"
+  },
+  "/Users/Dev/projects/copyIt/CommandLineTool/Sources/scriptVersion.swift": {
+    "dependencies": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/scriptVersion.d",
+    "object": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/scriptVersion.swift.o",
+    "swiftmodule": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/scriptVersion~partial.swiftmodule",
+    "swift-dependencies": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/scriptVersion.swiftdeps",
+    "diagnostics": "/Users/Dev/projects/copyIt/CommandLineTool/.build/index-build/arm64-apple-macosx/debug/copyPasteFromScreen.build/scriptVersion.dia"
+  }
+}
