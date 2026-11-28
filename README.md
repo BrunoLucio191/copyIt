@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="App/copyIt/copyIt/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png" />
+  <img src="App/copyIt/copyIt/Assets.xcassets/AppIcon.appiconset/icon_512x512@2x.png"  
+       width="256"
+       height="256"
+    />
 </p>
 
 # CopyIt
