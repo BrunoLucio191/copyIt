@@ -1,4 +1,4 @@
-A really small application for selecting and copying text from your screen
+## A really small application for selecting and copying text from your screen
 
 copyIt uses the Vision API from apple for reading text inside an image and
 it also uses the screencapture tools in macOS, the whole application is really
