@@ -3,10 +3,10 @@
        width="256"
        height="256"
     />
+  A really small application for selecting and copying text from your screen
 </p>
 
 # CopyIt
-A really small application for selecting and copying text from your screen
 
 <img width="800" height="456" alt="CopyItDemonstration" src="https://github.com/user-attachments/assets/a6ad8478-7190-44aa-b290-a7253963fa1c" />
 
