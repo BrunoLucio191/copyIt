@@ -18,4 +18,16 @@ You can also use the script version from the terminal by typing
 ```bash
 swift "./the script directory"
 ```
- 
+Out of the box, the app supports only English and Brazilian Portuguese.
+
+To add support for other languages, you'll need to modify the source code and recompile the app in Xcode.
+
+In the source code, locate the `recognitionLanguages` property:
+
+ ```swift
+ request.recognitionLanguages = [
+            Locale.Language(identifier: "pt-BR"), Locale.Language(identifier: "en-US"),
+            //add more language identifiers here
+        ]
+```
+When you run the app, macOS may prompt you to download the corresponding language recognition assets if they aren't already installed.
