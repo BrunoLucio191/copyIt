@@ -12,7 +12,7 @@
 <img width="800" height="456" alt="CopyItDemonstration" src="https://github.com/user-attachments/assets/a6ad8478-7190-44aa-b290-a7253963fa1c" />
 </p>
 
-copyIt uses Apple's Vision API for reading text from an image and
+CopyIt uses Apple's Vision API for reading text from an image and
 saving it inside your clipboard. The whole application is really
 tine and just have a single button in the menubar.
 
